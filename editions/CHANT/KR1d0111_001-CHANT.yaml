@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR1d0111/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 地官司徒均人豐年則公旬用三日焉注旬均也讀如㽦㽦原隰之㽦常純反陸德明釋文司市以量度成賈而徵儥成賈定賈奠物賈其賈平大賈小賈賈賤恒賈而故賈凡十二音嫁餘音古釋文引聶氏及沈云儥音笛釋文引聶氏以賈民禁偽而除詐賈音古釋文引聶沈國君過市則刑人赦注若遊觀則施惠以為說也說如銳反釋文草人赤緹用羊緹吐弟反釋文土訓以詔地事注幽并地宜麻亡皮反釋文麻如字一本作糜李及聶氏云云廩人大祭祀則共其接盛注接讀為一扱再祭之扱創陟反釋文引李聶天卜一曰玉兆二曰瓦兆三曰原兆注其象似玉瓦原之舋鏬舋音問依字作璺釋文云沈依聶氏其經運十運音徽釋文梓人以胸鳴者胸音胃釋文
+  hash: sha256:f375e539fb66fc180cd60668a09f849e284a68f2c1c85ef4058cba45ee42c02d
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR1d0111_CHANT_001-1a.1-h}
+metadata:
+  title: 周禮聶氏音一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR1d0111.xml
+hash: sha256:ef3e988d6688f410abeaa7d34e0d9b95c63231dcc50c23b4715da007bcc97917
