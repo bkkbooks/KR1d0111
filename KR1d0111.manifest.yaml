@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0111_001.yaml, hash: 'sha256:488fc7562eb3175b3c169309a2e9b405bff0bb7e81ff4f00eefe5cb608e0a0f8'}
+  - {seq: 1, filename: KR1d0111_001.yaml, hash: 'sha256:ef3e988d6688f410abeaa7d34e0d9b95c63231dcc50c23b4715da007bcc97917'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0111_001.markers.yaml, hash: 'sha256:7486b29df54463b72c0f4c8793e9de8c1a75bde50e7b03e4bcf7fc83cf6e06b9'}
+  - {seq: 1, role: markers, filename: assets/KR1d0111_001.markers.yaml, hash: 'sha256:e3c47348aefe7b0b6fcc5c68ab2ce4a0e54533a67d96e61202496df874e9b2b7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 地官司徒
   type: section
   level: 1
-hash: sha256:60470c652ceca69f01cf5060de76eda341a0d36560d2b670a08394720c6e8999
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fcd89c3de016bc03c6e8b19c0159ead24f276eebe47da510e49d842144e64bad
