@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1d0111/v1
 canonical_location: https://kanripo.org/bkk/KR1d0111/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 周禮聶氏音一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0111_001.yaml, hash: 'sha256:ef3e988d6688f410abeaa7d34e0d9b95c63231dcc50c23b4715da007bcc97917'}
+  - {seq: 1, filename: KR1d0111_001.yaml, hash: 'sha256:bf386714666b250b33d780ed36f452e932373a93ccbe6414b3f3d0e6623869a2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0111_001.markers.yaml, hash: 'sha256:e3c47348aefe7b0b6fcc5c68ab2ce4a0e54533a67d96e61202496df874e9b2b7'}
+  - {seq: 1, role: markers, filename: assets/KR1d0111_001.markers.yaml, hash: 'sha256:9f4969cba3d9fe20aee180f65dc67c797aa7f9a1018c702d95d673537dd80208'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 地官司徒
   type: section
   level: 1
-hash: sha256:fcd89c3de016bc03c6e8b19c0159ead24f276eebe47da510e49d842144e64bad
+hash: sha256:84d1ed09cc8e42e20c3d47a265a6b60fcac6133adf956c4d1e4d476828dc58d1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
